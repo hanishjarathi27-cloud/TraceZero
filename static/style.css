@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b12;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+main {
+    max-width: 1050px;
+    margin: 75px auto;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 52px;
+    letter-spacing: -2px;
+    color: #ffffff;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+h1 span {
+    color: #ef4444;
+}
+
+main > p {
+    color: #9ca3af;
+    font-size: 16px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    max-width: 700px;
+    margin: auto;
+}
+
+input {
+    flex: 1;
+    padding: 16px;
+    background: #151a25;
+    border: 1px solid #303849;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ef4444;
+}
+
+button {
+    padding: 16px 24px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #b91c1c;
+}
+
+#result {
+    margin-top: 50px;
+}
+
+#result h2 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+}
+
+.dns-card {
+    background: #111722;
+    border: 1px solid #283244;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 18px;
+    transition: border-color 0.2s;
+}
+
+.dns-card:hover {
+    border-color: #475569;
+}
+
+.dns-card h3 {
+    color: #f87171;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.dns-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+.dns-record {
+    background: #080b12;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #202a3a;
+}
+
+/* Risk score styling */
+
+.risk-score {
+    font-size: 38px;
+    font-weight: bold;
+    color: #f87171;
+    margin: 10px 0;
+}
+
+.risk-progress {
+    width: 100%;
+    height: 10px;
+    background: #273244;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 18px 0;
+}
+
+.risk-progress-fill {
+    height: 100%;
+    background: #ef4444;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* Responsive layout */
+
+@media (max-width: 650px) {
+    main {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .dns-card {
+        padding: 18px;
+    }
+}
+.download-button {
+    display: block;
+    width: 100%;
+    margin: 25px auto;
+    padding: 17px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.download-button:hover {
+    background: #b91c1c;
+}

@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TraceZero | Digital Footprint Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <main>
+        <h1>TraceZero<span>.</span></h1>
+
+        <p>Understand your digital footprint.</p>
+
+        <form id="analyzeForm">
+            <input
+                type="text"
+                id="domain"
+                placeholder="Enter a domain (example.com)"
+                required
+            >
+
+            <button type="submit">Analyze Domain</button>
+        </form>
+
+        <div id="result"></div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
