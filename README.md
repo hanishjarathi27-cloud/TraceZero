@@ -1,110 +1,125 @@
-\# TraceZero
+# TraceZero — Digital Footprint & Security Analysis
 
+**Analyze. Assess. Understand your digital exposure.**
 
+TraceZero is a Python-based web application that performs automated domain security analysis. It examines publicly accessible DNS records, SSL certificates and HTTP security headers, then generates a risk assessment and downloadable PDF report.
 
-\### Digital Footprint \& Security Analysis
+## 🚀 Live Demo
 
+**Try TraceZero:** https://tracezero-4n2y.onrender.com
 
+**GitHub Repository:** https://github.com/hanishjarathi27-cloud/TraceZero
 
-TraceZero is a Python-based web application designed to analyze the digital footprint and basic security posture of a domain.
+*Note: The free hosting service may sleep after inactivity, so the first visit can take a little longer to load.*
 
+## ✨ Features
 
+- **DNS Analysis:** Retrieves and analyzes domain DNS records.
+- **TXT Record Classification:** Identifies and classifies TXT records.
+- **SSL Certificate Analysis:** Checks certificate validity, issuer and expiry information.
+- **HTTP Security Headers:** Examines important HTTP security headers.
+- **Risk Assessment:** Calculates a heuristic security risk score.
+- **PDF Report Generation:** Generates downloadable domain security reports.
 
-\## Features
+## 🛠️ Tech Stack
 
+| Technology | Purpose |
+|---|---|
+| Python | Backend development |
+| Flask | Web framework |
+| HTML & CSS | Frontend structure and styling |
+| JavaScript | Frontend interactions |
+| dnspython | DNS analysis |
+| Requests | HTTP requests |
+| ReportLab | PDF report generation |
+| Gunicorn | Production application server |
+| Render | Cloud deployment |
+| Git & GitHub | Version control |
 
+## 📁 Project Structure
 
-\- DNS record analysis
+```text
+TraceZero/
+│
+├── analyzer/
+│   ├── dns_analyzer.py
+│   ├── footprint_analyzer.py
+│   ├── header_analyzer.py
+│   ├── report_generator.py
+│   ├── risk_analyzer.py
+│   ├── ssl_analyzer.py
+│   └── txt_classifier.py
+│
+├── static/
+│   ├── script.js
+│   └── style.css
+│
+├── templates/
+│   └── index.html
+│
+├── reports/
+├── app.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-\- SSL/TLS certificate assessment
+## ⚙️ Installation & Setup
 
-\- HTTP security header analysis
+### 1. Clone the repository
 
-\- TXT record classification
+```bash
+git clone https://github.com/hanishjarathi27-cloud/TraceZero.git
+cd TraceZero
+```
 
-\- Automated security risk scoring
+### 2. Create a virtual environment
 
-\- PDF security report generation
+```bash
+python -m venv venv
+```
 
+### 3. Activate the virtual environment
 
+**Windows PowerShell:**
 
-\## Tech Stack
+```powershell
+.\venv\Scripts\Activate.ps1
+```
 
+### 4. Install dependencies
 
+```bash
+pip install -r requirements.txt
+```
 
-\- Python
+### 5. Run the application
 
-\- Flask
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-\- DNSPython
-
-\- Requests
-
-\- ReportLab
-
-
-
-\## Installation
-
-
-
-1\. Clone the repository.
-
-2\. Navigate to the project folder.
-
-3\. Create a virtual environment:
-
-
-
-&#x20;  python -m venv venv
-
-
-
-4\. Activate it:
-
-
-
-&#x20;  venv\\Scripts\\activate
-
-
-
-5\. Install dependencies:
-
-
-
-&#x20;  pip install -r requirements.txt
-
-
-
-\## Run the Application
-
-
-
+```bash
 python app.py
+```
 
+### 6. Open in your browser
 
+```text
+http://127.0.0.1:5000
+```
 
-Open http://127.0.0.1:5000 in your browser.
+## ☁️ Deployment
 
+TraceZero is deployed using Render and connected to its GitHub repository.
 
+The application uses Gunicorn as its production server.
 
-\## Disclaimer
+## ⚠️ Disclaimer
 
+TraceZero provides automated security observations based on publicly accessible domain information. Its risk score is based on heuristic analysis and does not represent a complete penetration test, professional security audit or guarantee of security.
 
+Use this tool only for domains you own or have permission to assess.
 
-TraceZero is intended for educational and authorized security assessment purposes only.
+## 👨‍💻 Author
 
+**Hanish Jarathi**
 
-
-\## Author
-
-
-
-Hanish Jarathi
-
+- GitHub: https://github.com/hanishjarathi27-cloud
+- Project: https://github.com/hanishjarathi27-cloud/TraceZero
